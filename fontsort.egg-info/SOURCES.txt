@@ -1,0 +1,15 @@
+LICENSE
+pyproject.toml
+fontsort/__init__.py
+fontsort/__main__.py
+fontsort/cli.py
+fontsort/fontinfo.py
+fontsort/sorter.py
+fontsort.egg-info/PKG-INFO
+fontsort.egg-info/SOURCES.txt
+fontsort.egg-info/dependency_links.txt
+fontsort.egg-info/entry_points.txt
+fontsort.egg-info/top_level.txt
+tests/test_cli.py
+tests/test_fontinfo.py
+tests/test_sorter.py

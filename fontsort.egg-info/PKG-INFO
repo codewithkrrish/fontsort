@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: fontsort
+Version: 0.1.0
+Summary: Sort a messy fonts folder into family folders, renamed by what each font actually calls itself
+Author-email: Krrish <codewithkrrish7@gmail.com>
+License: MIT
+Project-URL: Homepage, https://github.com/codewithkrrish/fontsort
+Project-URL: Repository, https://github.com/codewithkrrish/fontsort
+Keywords: fonts,ttf,otf,organize,cli
+Classifier: Development Status :: 4 - Beta
+Classifier: Environment :: Console
+Classifier: Intended Audience :: End Users/Desktop
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Topic :: Utilities
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: license-file
